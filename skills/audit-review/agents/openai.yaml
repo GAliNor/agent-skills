@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit Review"
+  short_description: "Verify audit findings and review staged fixes"
+  default_prompt: "Use $audit-review to review the named audit handover against the staged diff."

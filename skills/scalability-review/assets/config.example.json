@@ -1,0 +1,37 @@
+{
+  "baseUrl": "http://127.0.0.1:8000",
+  "baseArrivalRate": 10,
+  "headroomMultiplier": 10,
+  "phaseSeconds": 60,
+  "preAllocatedVUs": 50,
+  "maxVUs": 500,
+  "p95Milliseconds": 500,
+  "journeyP95Milliseconds": 2000,
+  "tokenTtlSeconds": 900,
+  "login": {
+    "path": "/api/auth/login",
+    "encoding": "json",
+    "tokenField": "access_token"
+  },
+  "accounts": [
+    {
+      "siteId": "REPLACE_WITH_LOCAL_SITE_ID",
+      "body": {
+        "email": "REPLACE_WITH_LOCAL_FIXTURE_ACCOUNT",
+        "password": "REPLACE_WITH_LOCAL_DUMMY_PASSWORD"
+      }
+    }
+  ],
+  "journeys": [
+    {
+      "name": "main-list",
+      "weight": 4,
+      "steps": [{"path": "/api/REPLACE_WITH_RESOURCE?site_id={siteId}&limit=25", "status": 200, "jsonKey": "items"}]
+    },
+    {
+      "name": "dashboard",
+      "weight": 1,
+      "steps": [{"path": "/api/REPLACE_WITH_DASHBOARD?site_id={siteId}", "status": 200}]
+    }
+  ]
+}

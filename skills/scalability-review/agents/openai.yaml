@@ -1,0 +1,6 @@
+interface:
+  display_name: "Scalability Review"
+  short_description: "Measure local capacity and prioritize scale changes"
+  default_prompt: "Use $scalability-review to assess this stack against the stated workload and run a bounded local load test."
+policy:
+  allow_implicit_invocation: false

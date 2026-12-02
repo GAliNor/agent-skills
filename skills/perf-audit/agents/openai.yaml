@@ -1,0 +1,6 @@
+interface:
+  display_name: "Performance Audit"
+  short_description: "Measure full-stack speed and stage narrow fixes"
+  default_prompt: "Use $perf-audit to measure this project, apply eligible low-risk fixes and write the shared handover."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Security Audit"
+  short_description: "Audit source and validate a local test stack"
+  default_prompt: "Use $security-audit to audit this repository and leave staged low-risk fixes with a Claude handover."
+policy:
+  allow_implicit_invocation: false
